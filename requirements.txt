@@ -1,0 +1,6 @@
+streamlit
+requests
+python-dotenv
+openai
+beautifulsoup4
+pydantic
